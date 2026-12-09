@@ -1,4 +1,4 @@
-public class interfaces {
+public class Preparable {
     interface preparable{
         void asiganarpreparacion (String Tpreparacion) throws IllegalArgumentException;
             String getPreparacion ();
