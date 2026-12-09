@@ -34,13 +34,18 @@ public class CarniceriaSevicio {
     }
 
     public void mostrarInventario() {
-        System.out.println(" INVENTARIO ORDENADO (TreeMap)");
+        System.out.println("INVENTARIO ORDENADO (con tree map)");
+        if (inventario.isEmpty()) {
+            System.out.println("No hay cortes registrados en el inventario.");
+            return;
+        }
         for (cortedecarne corte : inventario.values()) {
             System.out.println(corte);
         }
     }
 
-    public void agregarAlPedido(String codigo, double kilos, String preparacion) throws Productonodisponible, IllegalArgumentException {
+    public void agregarAlPedido(String codigo, double kilos, String preparacion)
+            throws Productonodisponible, IllegalArgumentException {
         if (codigo == null || codigo.isBlank()) {
             throw new IllegalArgumentException("El código del corte no puede estar vacío.");
         }
