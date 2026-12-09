@@ -68,7 +68,7 @@ public class CarniceriaSevicio {
     }
 
     public void mostrarPedido() throws IllegalArgumentException {
-        System.out.println("\n=== PEDIDO ACTUAL ===");
+        System.out.println("PEDIDO ACTUAL");
         if (pedidoActual.isEmpty()) {
             System.out.println("El pedido está vacío.");
             return;
@@ -78,7 +78,7 @@ public class CarniceriaSevicio {
             System.out.println(item);
             total += item.getSubtotal();
         }
-        System.out.println("Cortes distintos en el pedido (Set): " + codigosEnPedido);
+        System.out.println("Cortes distintos en el pedido (uso de set): " + codigosEnPedido);
         System.out.printf("TOTAL A PAGAR: $%.2f%n", total);
     }
 
