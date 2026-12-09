@@ -9,7 +9,7 @@ public abstract class cortedecarne {
         this.codigo = codigo;
         this.nombre = nombre;
         setPrecioPorKg(precioporKg);
-        setStockKg(stockg);
+        setStockKg(stockkg);
     }
 
     public String getcodigo() {

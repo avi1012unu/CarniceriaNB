@@ -10,7 +10,7 @@ public class CarniceriaSevicio {
     private final List<ProductoPedido> pedidoActual = new ArrayList<>();
     private final Set<String> codigosEnPedido = new HashSet<>();
 
-    public void CarniceriaServicio() {
+    public  CarniceriaSevicio() {
         cargarInventarioInicial();
     }
 
