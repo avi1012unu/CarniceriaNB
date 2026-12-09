@@ -1,9 +1,8 @@
-public class CorteRes  extends cortedecarne implements Preparable{
+public class CorteRes  extends cortedecarne implements  Preparable{
     
     private String preparacion = "Corte normal";
 
-    public CorteRes(String codigo, String nombre, double precioPorKg, double stockKg)
-            throws IllegalArgumentException {
+    public CorteRes(String codigo, String nombre, double precioPorKg, double stockKg)  throws IllegalArgumentException {
         super(codigo, nombre, precioPorKg, stockKg);
     }
 
@@ -33,6 +32,4 @@ public class CorteRes  extends cortedecarne implements Preparable{
     public String getPreparacion() {
         return preparacion;
     }
-}
-    
 }

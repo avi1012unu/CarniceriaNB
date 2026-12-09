@@ -1,5 +1,5 @@
 public abstract class cortedecarne {
-    //se crea una calse abtrasta con sus distintos metdos y su repectivo overide
+    //se crea una calse abtrasta con sus distintos metdos y su repectivo overi
     private String codigo;
     private String nombre;
     private double precioporKg;
