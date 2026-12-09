@@ -40,8 +40,7 @@ public class CarniceriaSevicio {
         }
     }
 
-    public void agregarAlPedido(String codigo, double kilos, String preparacion)
-            throws Productonodisponible, IllegalArgumentException {
+    public void agregarAlPedido(String codigo, double kilos, String preparacion) throws Productonodisponible, IllegalArgumentException {
         if (codigo == null || codigo.isBlank()) {
             throw new IllegalArgumentException("El código del corte no puede estar vacío.");
         }
@@ -53,13 +52,16 @@ public class CarniceriaSevicio {
             throw new Productonodisponible("No existe un corte con el código '" + clave + "'.");
         }
 
-        corte.descontarstock(kilos);
+        corte.descontarStock(kilos);
 
         String prepFinal = "Estándar";
         if (corte instanceof Preparable prep) {
             prep.asignarPreparacion(preparacion);
             prepFinal = prep.getPreparacion();
         }
+
+        pedidoActual.add(new ProductoPedido(corte, kilos, prepFinal));
+        codigosEnPedido.add(clave);
 
         pedidoActual.add(new ProductoPedido(corte, kilos, prepFinal));
         codigosEnPedido.add(clave);

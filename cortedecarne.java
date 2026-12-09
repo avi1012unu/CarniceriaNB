@@ -5,13 +5,11 @@ public abstract class cortedecarne {
     private double precioporKg;
     private double stockg;
 
-    public cortedecarne(String codigo, String nombre, double precioporKg, double stockkg)
-            throws IllegalArgumentException {
+    public cortedecarne(String codigo, String nombre, double precioporKg, double stockkg) throws IllegalArgumentException {
         this.codigo = codigo;
         this.nombre = nombre;
         setPrecioPorKg(precioporKg);
         setStockKg(stockg);
-
     }
 
     public String getcodigo() {
@@ -44,8 +42,7 @@ public abstract class cortedecarne {
         this.stockg = stockKg;
     }
 
-    public void descontarStock(double kilos)
-            throws exepciones, IllegalArgumentException {
+    public void descontarStock(double kilos) throws  IllegalArgumentException {
         if (kilos <= 0) {
             throw new IllegalArgumentException("La cantidad en kg debe ser mayor que 0.");
         }
